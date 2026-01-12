@@ -1,0 +1,105 @@
+{
+  "utilizatori": [
+    {
+      "id": "ac0292b2-08e0-4061-8cab-9c0a3949fffb",
+      "username": "admin",
+      "parola": "admin",
+      "rol": 1
+    },
+    {
+      "id": "3391f885-fd4f-41e3-869d-bf574be06053",
+      "username": "client",
+      "parola": "client",
+      "rol": 2
+    }
+  ],
+  "camere": [
+    {
+      "numar": 101,
+      "tip": "Single",
+      "capacitate": 1,
+      "pretBazaNoapte": 180,
+      "facilitati": [
+        "WiFi",
+        "AC"
+      ],
+      "status": "Libera"
+    },
+    {
+      "numar": 102,
+      "tip": "Single",
+      "capacitate": 1,
+      "pretBazaNoapte": 170,
+      "facilitati": [
+        "WiFi"
+      ],
+      "status": "Libera"
+    },
+    {
+      "numar": 201,
+      "tip": "Dubla",
+      "capacitate": 2,
+      "pretBazaNoapte": 240,
+      "facilitati": [
+        "WiFi",
+        "Balcon"
+      ],
+      "status": "Libera"
+    },
+    {
+      "numar": 202,
+      "tip": "Dubla",
+      "capacitate": 2,
+      "pretBazaNoapte": 260,
+      "facilitati": [
+        "WiFi",
+        "AC",
+        "Balcon"
+      ],
+      "status": "InCuratenie"
+    },
+    {
+      "numar": 301,
+      "tip": "Suite",
+      "capacitate": 3,
+      "pretBazaNoapte": 380,
+      "facilitati": [
+        "WiFi",
+        "AC",
+        "Living"
+      ],
+      "status": "Libera"
+    },
+    {
+      "numar": 302,
+      "tip": "Suite",
+      "capacitate": 4,
+      "pretBazaNoapte": 420,
+      "facilitati": [
+        "WiFi",
+        "AC",
+        "Jacuzzi"
+      ],
+      "status": "Libera"
+    }
+  ],
+  "rezervari": [
+    {
+      "id": "022f290d-5cb4-4f38-a3b7-faff16b5cb4f",
+      "idClient": "276a17ca-e7b0-40e5-b57e-21bdeff9d222",
+      "numeClient": "pop",
+      "emailClient": "pop22@gmail.com",
+      "telefonClient": "0764637843",
+      "numarCamera": 202,
+      "dataCheckIn": "2026-01-15T00:00:00",
+      "dataCheckOut": "2026-01-19T00:00:00",
+      "numarNopti": 4,
+      "micDejun": true,
+      "parcare": true,
+      "status": 1,
+      "pretTotal": 1514.04,
+      "checkInFacut": false,
+      "checkOutFacut": true
+    }
+  ]
+}
